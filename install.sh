@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-REPO_URL=${OXENTE_REPO:-}
+REPO_URL=${OXENTE_REPO:-https://github.com/reiserfs/oxente-zsh-theme.git}
 
 usage() {
   echo "uso: $0 [--country CODIGO] [--dir DESTINO]" >&2

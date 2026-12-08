@@ -11,7 +11,7 @@ só ASCII e 8 cores quando o terminal não aguenta mais do que isso.
 ## Instalação
 
 ```sh
-git clone <URL-deste-repositorio> ~/.oxente
+git clone https://github.com/reiserfs/oxente-zsh-theme.git ~/.oxente
 ~/.oxente/install.sh --country br
 exec zsh
 ```
